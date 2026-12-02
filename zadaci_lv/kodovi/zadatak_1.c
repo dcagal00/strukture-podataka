@@ -1,6 +1,4 @@
 #include<stdio.h>
-#include<stdlib.h>
-
 typedef struct student{
 char name[10];
 char lastName[10];
